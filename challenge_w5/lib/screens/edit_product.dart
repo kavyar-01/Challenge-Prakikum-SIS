@@ -94,7 +94,7 @@ class _EditProductPageState extends State<EditProductPage> {
                   decoration: InputDecoration(
                     labelText: 'Nama Produk',
                     border: OutlineInputBorder(),
-                    prefixIcon: Icon(Icons.fastfood),
+                    prefixIcon: Icon(Icons.laptop),
                   ),
                   validator: (value) {
                     if (value == null || value.isEmpty) {
